@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Light Mode Code  */
+
+:root {
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --surface-2: #EEF2F7;
+    --text: #111827;
+    --text-light: #585d66;
+    --primary: #0F766E;
+    --primary-hover: #0A5C56;
+    --accent: #D4AF37;
+    --border: #E5E7EB;
+    --shadow: 0 15px 35px rgba(0, 0, 0, .08);
+    --radius: 18px;
+}
+
+/* Dark Mode Code  */
+
+body.dark {
+    --bg: #08111F;
+    --surface: #111827;
+    --surface-2: #172235;
+    --text: #FFFFFF;
+    --text-light: #CBD5E1;
+    --primary: #2DD4BF;
+    --primary-hover: #25C2AE;
+    --border: #2D3748;
+    --shadow: 0 20px 45px rgba(0, 0, 0, .45);
+}
+
+body {
+    font-family: "inter", sans-serif;
+    background-color: red;
+}
+
+.container {
+    max-width: 1120px;
+    margin: auto;
+    padding-inline: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-light);
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.actions button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: .9rem 1.8rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.actions button:hover {
+    background: var(--primary-hover);
+}
+
+.navbar {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1200px,90%);
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 999px;
+    border: 1px solid rgba( 255, 255, 255, 0.4);
+    box-shadow: var(--shadow);
+    z-index: 1000;
+}
+
+.logo a {
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo p {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.theme-toggle {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba( 0, 0, 0, .1);
+}
