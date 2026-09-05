@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-/* Light Mode Code  */
+/* Light Mode */
 
 :root {
     --bg: #F8FAFC;
@@ -20,7 +20,7 @@
     --radius: 18px;
 }
 
-/* Dark Mode Code  */
+/* Dark Mode */
 
 body.dark {
     --bg: #08111F;
@@ -35,9 +35,12 @@ body.dark {
 }
 
 body {
-    font-family: "inter", sans-serif;
-    background-color: red;
+    font-family: "Inter", sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
 }
+
+/* NAVBAR SECTION CODE  */
 
 .container {
     max-width: 1120px;
@@ -59,7 +62,7 @@ body {
     text-decoration: none;
     font-size: 1rem;
     font-weight: 600;
-    color: var(--text-light);
+    color: var(--surface);
     transition: .3s;
 }
 
@@ -93,11 +96,12 @@ body {
     top: 1.5rem;
     left: 50%;
     transform: translateX(-50%);
-    width: min(1200px,90%);
-    background: rgba(255, 255, 255, 0.75);
+    padding: .5rem;
+    width: min(1200px, 90%);
+    background: rgba(255, 255, 255, 0.04);
     backdrop-filter: blur(12px);
     border-radius: 999px;
-    border: 1px solid rgba( 255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.4);
     box-shadow: var(--shadow);
     z-index: 1000;
 }
@@ -111,7 +115,7 @@ body {
 
 .logo p {
     font-size: 1rem;
-    color: var(--text-light);
+    color: var(--surface);
 }
 
 .theme-toggle {
@@ -123,5 +127,88 @@ body {
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    box-shadow: 0 8px 20px rgba( 0, 0, 0, .1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .1);
+}
+
+/* HERO SECTION CODE  */
+
+.hero {
+    min-height: 100vh;
+    background-image: url(brian-babb-XbwHrt87mQ0-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.hero-content {
+    width: min(700px, 90%);
+    text-align: center;
+    transform: translateY(160px);
+}
+.floating-bar {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(12px);
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.50);
+    box-shadow: var(--shadow);
+}
+.floating-bar p {
+    font-size: 1rem;
+    color: var(--text-light);
+    font-weight: bold;
+}
+.content-heading {
+    margin-top: 2rem;
+    text-align: center;
+}
+.content-heading h1 {
+    margin: 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    line-height: 0.95;
+    font-weight: 600;
+    color: white;
+}
+.hero-description {
+    max-width: 600px;
+    margin: 1.5rem auto 0;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.primary-btn,
+.secondary-btn {
+    padding: 0.9rem 1.6rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.primary-btn {
+    background: var(--primary);
+    color: white;
+}
+.primary-btn:hover {
+    background: var(--primary-hover);
+}
+.secondary-btn {
+    background: rgba(255, 255, 255, 0.20);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.50);
+    backdrop-filter: blur(12px);
+}
+.secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.30);
+    backdrop-filter: blur(2px);
 }
