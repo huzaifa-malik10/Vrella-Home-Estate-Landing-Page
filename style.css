@@ -103,7 +103,7 @@ body {
     border-radius: 999px;
     border: 1px solid rgba(255, 255, 255, 0.4);
     box-shadow: var(--shadow);
-    z-index: 1000;
+    z-index: 100;
 }
 
 .logo a {
@@ -133,21 +133,23 @@ body {
 /* HERO SECTION CODE  */
 
 .hero {
+    position: relative;
     min-height: 100vh;
-    background-image: url(brian-babb-XbwHrt87mQ0-unsplash.jpg);
+    background-image: url("brian-babb-XbwHrt87mQ0-unsplash.jpg");
     background-repeat: no-repeat;
     background-position: center;
-    background-attachment: fixed;
     background-size: cover;
     display: flex;
     justify-content: center;
     align-items: flex-start;
 }
+
 .hero-content {
     width: min(700px, 90%);
     text-align: center;
     transform: translateY(160px);
 }
+
 .floating-bar {
     display: inline-block;
     padding: 0.6rem 1rem;
@@ -157,15 +159,18 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.50);
     box-shadow: var(--shadow);
 }
+
 .floating-bar p {
     font-size: 1rem;
-    color: var(--text-light);
+    color: var(--surface);
     font-weight: bold;
 }
+
 .content-heading {
     margin-top: 2rem;
     text-align: center;
 }
+
 .content-heading h1 {
     margin: 0;
     font-family: "Cormorant Garamond", serif;
@@ -174,6 +179,7 @@ body {
     font-weight: 600;
     color: white;
 }
+
 .hero-description {
     max-width: 600px;
     margin: 1.5rem auto 0;
@@ -181,12 +187,14 @@ body {
     line-height: 1.7;
     color: rgba(255, 255, 255, 0.85);
 }
+
 .hero-actions {
     display: flex;
     justify-content: center;
     gap: 1rem;
     margin-top: 2rem;
 }
+
 .primary-btn,
 .secondary-btn {
     padding: 0.9rem 1.6rem;
@@ -195,20 +203,55 @@ body {
     font-weight: 600;
     transition: 0.3s;
 }
+
 .primary-btn {
     background: var(--primary);
     color: white;
 }
+
 .primary-btn:hover {
     background: var(--primary-hover);
 }
+
 .secondary-btn {
     background: rgba(255, 255, 255, 0.20);
     color: white;
     border: 1px solid rgba(255, 255, 255, 0.50);
     backdrop-filter: blur(12px);
 }
+
 .secondary-btn:hover {
     background: rgba(255, 255, 255, 0.30);
     backdrop-filter: blur(2px);
+}
+
+/* Drop Down Menu Code  */
+
+.drop-down {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1000px, 90%);
+    z-index: 10;
+}
+
+.search-bar {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.search-bar form {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.search-bar select {
+    padding: 0.8rem 1rem;
+    border: none;
+    border-radius: 12px;
+    background: #f5f5f5;
 }
